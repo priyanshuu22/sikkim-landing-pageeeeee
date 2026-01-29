@@ -1,0 +1,23 @@
+.profile {
+  width: 100% !important;
+  max-width: 220px !important;
+  height: 220px !important;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin: 20px auto;
+}
+
+.proof-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.proof-wrap img {
+  width: 100% !important;
+  max-width: 320px !important;
+  height: auto !important;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
